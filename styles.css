@@ -1,0 +1,89 @@
+body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+.language-button[aria-pressed="true"] {
+            background-color: #e5e7eb;
+            box-shadow: 0 0 0 1px #94a3b8;
+        }
+
+        /* Ukrycie strzałek w polach number dla czystszego wyglądu bloczka */
+        input[type="number"]::-webkit-outer-spin-button,
+        input[type="number"]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+
+
+        /* Naprzemienne kolorowanie wierszy nawiązujące do papierowego bloczka */
+        .notepad-row:nth-child(even) {
+            background-color: #e5e7eb; /* jasnoszary pasek */
+        }
+        .notepad-row:nth-child(odd) {
+            background-color: #ffffff; /* biały pasek */
+        }
+
+
+        /* Wyróżnienie lidera */
+        .leader-row {
+            box-shadow: inset 4px 0 0 #d97706;
+        }
+
+
+        /* Przyklejone kolumny na mniejszych ekranach */
+        .sticky-col-left {
+            position: sticky;
+            left: 0;
+            z-index: 10;
+            background-color: inherit;
+        }
+        .sticky-col-right {
+            position: sticky;
+            right: 0;
+            z-index: 10;
+            background-color: inherit;
+        }
+
+
+        /* Cień dla przyklejonych kolumn przy przewijaniu */
+        .sticky-col-left::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -6px;
+            bottom: 0;
+            width: 6px;
+            pointer-events: none;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0));
+        }
+        .sticky-col-right::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -6px;
+            bottom: 0;
+            width: 6px;
+            pointer-events: none;
+            background: linear-gradient(to left, rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0));
+        }
+
+
+        /* Stylizacja paska przewijania tabeli */
+        .table-scroll::-webkit-scrollbar {
+            height: 8px;
+        }
+        .table-scroll::-webkit-scrollbar-track {
+            background: #e5e7eb;
+            border-radius: 4px;
+        }
+        .table-scroll::-webkit-scrollbar-thumb {
+            background: #9ca3af;
+            border-radius: 4px;
+        }
+        .table-scroll::-webkit-scrollbar-thumb:hover {
+            background: #6b7280;
+        }
