@@ -3,8 +3,8 @@
             const ROUNDS_COUNT = 15;
             const translations = {
                 pl: {
-                    documentTitle: 'Bloczek do liczenia punktów',
-                    appTitle: 'Bloczek wyników',
+                    documentTitle: 'Arkusz wyników',
+                    appTitle: 'Arkusz wyników',
                     appDescription: 'Zapisuj punkty w 15 rundach • Automatyczne sumowanie',
                     clearScores: 'Wyczyść wyniki',
                     resetAll: 'Resetuj wszystko',
@@ -145,15 +145,6 @@
                 } catch (e) {
                     console.warn('Nie udało się odczytać stanu z localStorage:', e);
                 }
-
-
-                // Przykładowi gracze na start przy pierwszym uruchomieniu
-                state.players = [
-                    { id: generateId(), name: 'Anna', scores: Array(ROUNDS_COUNT).fill('') },
-                    { id: generateId(), name: 'Bartek', scores: Array(ROUNDS_COUNT).fill('') },
-                    { id: generateId(), name: 'Kasia', scores: Array(ROUNDS_COUNT).fill('') }
-                ];
-                saveState();
             }
 
 

@@ -14,7 +14,7 @@ Open [http://localhost:8000](http://localhost:8000) in your browser. You can als
 
 ## Use
 
-- Add players by entering a name and clicking **Dodaj gracza** (or pressing Enter). The first visit starts with sample players.
+- Add players by entering a name and clicking **Dodaj gracza** (or pressing Enter). The scoreboard starts empty.
 - Enter a score in each player's round cell. Totals and the leader update automatically; scores are saved in the browser.
 - Remove an individual player with the **×** beside their name.
 - Click **Wyczyść wyniki** to clear scores while keeping the players, or **Resetuj wszystko** to remove the players and scores.
